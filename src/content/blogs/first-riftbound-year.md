@@ -18,7 +18,7 @@ Leading up to the event, I had spent almost no time practicing. I made some rush
 
 With day 2 secured, I was also the only Kha'zix, so I was guaranteed the Foil Best of for Kha'zix, one of the long awaited prizes that had eluded me. But of course, the job was not done, and I found myself fighting for my top 58, ending up going 3-3 on the day and ending with an unfortunate 60th place, bubbling just out of the prizing due to tiebreakers. As fate would have it, though, exactly two people above me ended up getting disqualified, and during one of the side events, I was called up to claim my prize as the official 58th place contestant: the Overnumbered Plated Renekton. While not what I set out to get, it was awesome to get something, especially after finding out I had just bubbled out.
 
-![OVN Renekton](https://elwyncruz.github.io/bestofrenekton.png)
+![OVN Renekton](https://elwyncruz.github.io/bestofrenekton.jpg)
 
 Overall, it was an awesome year of Riftbound. And that's just on the competitive side: I also got to meet so many people and so many new friends, as well as find a third space at my local game stores and build awesome communities. Thank you for a great year, Riftbound!
 
