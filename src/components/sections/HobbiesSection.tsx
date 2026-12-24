@@ -40,9 +40,7 @@ export default function HobbiesSection() {
       </div>
       <div className="mx-auto my-4">
         <Button variant="link" asChild>
-          <Link href="/blog" scroll={false}>
-            View more
-          </Link>
+          <Link href="/blog">View more</Link>
         </Button>
       </div>
     </SectionContainer>

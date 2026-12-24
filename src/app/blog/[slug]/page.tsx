@@ -3,7 +3,12 @@ import { blogs } from "@/constants/blogData";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  const slugs = ["react-query-merchant", "chili-oil", "m24-tbd-1"];
+  const slugs = [
+    "react-query-merchant",
+    "chili-oil",
+    "m24-tbd-1",
+    "first-riftbound-year",
+  ];
   return slugs.map((slug) => ({
     slug,
   }));
